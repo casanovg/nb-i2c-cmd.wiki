@@ -1,4 +1,4 @@
-# Intro
+##Intro
 
 This is a guide to get a USBasp clone working on the following development environment:
 
@@ -8,4 +8,4 @@ This is a guide to get a USBasp clone working on the following development envir
 * AVRdude 6.3.0
 * Visual Studio 2017 Community with Visual Micro
 
-# A. Windows 10 driver installation
+## A. Windows 10 driver installation
