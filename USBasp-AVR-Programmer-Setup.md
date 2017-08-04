@@ -1,5 +1,3 @@
-2017-08-03 Gustavo Casanova
-
 ### Intro
 
 This is a guide to get a USBasp clone working on the following development environment:
