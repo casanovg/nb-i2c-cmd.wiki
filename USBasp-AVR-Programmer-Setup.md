@@ -12,5 +12,9 @@ This is a guide to get a USBasp clone working on the following development envir
 
 1. Plug in the USBasp AVR Programmer to a PC USB port. The programmer model used in this guide is an ATMega8A-based clone with 10-pin header and 3.3-5v switch named “EvUSBasp” made by Baite (www.betemcu.cn).
 
+KAPERNIK ...
+
+
+
 
 
